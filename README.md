@@ -9,11 +9,11 @@
  ╚═╝     ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝ ╚═════╝  ╚═════╝ ╚═════╝
 ```
 
-### Founder, [Haga](https://haga.mushoodhanif.com) — the independent verification layer for physical AI
+### Founder, [Haga](https://hagalabs.com) — the independent verification layer for physical AI
 
 *Sim-first robot policies are trained inside world models nobody independently audits. Haga stress-tests both and reports what breaks — reproducible numbers, shown failures, never a self-graded pass.*
 
-[![Haga](https://img.shields.io/badge/Haga-Request%20an%20eval-0f172a?style=for-the-badge)](https://haga.mushoodhanif.com)
+[![Haga](https://img.shields.io/badge/Haga-Request%20an%20eval-0f172a?style=for-the-badge)](https://hagalabs.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mushood-hanif)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/mohdmushood)
 
@@ -27,7 +27,7 @@ Nearly **7 years** in AI engineering across two companies — Confiz and Afiniti
 
 As of mid-2026 I'm full-time on **Haga**, sole-founder and building the independent physics-verification layer for world models and robot policies — the audit layer the physical-AI stack doesn't have yet.
 
-- 🔬 Building **[Haga](https://haga.mushoodhanif.com)** — adversarial physics stress-testing for sim-first robotics, spanning both robot-policy behavior and generative world-model output under one methodology
+- 🔬 Building **[Haga](https://hagalabs.com)** — adversarial physics stress-testing for sim-first robotics, spanning both robot-policy behavior and generative world-model output under one methodology
 - 🧠 ~7 years in AI/ML engineering: RAG, fine-tuning (LoRA/QLoRA), agentic systems (LangGraph, MCP), fraud/risk ML, MLOps
 - 🎓 B.S. Software Engineering (Hons.), GIFT University, Gujranwala, Pakistan
 - 📍 Based in Pakistan, working async with a global network of design partners and researchers
@@ -121,7 +121,7 @@ Open to design partners for Haga, researchers with artifacts worth stress-testin
 
 <div align="center">
 
-[![Haga](https://img.shields.io/badge/Haga-haga.mushoodhanif.com-0f172a?style=for-the-badge)](https://haga.mushoodhanif.com)
+[![Haga](https://img.shields.io/badge/Haga-hagalabs.com-0f172a?style=for-the-badge)](https://hagalabs.com)
 [![Haga on LinkedIn](https://img.shields.io/badge/Haga_Labs-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/company/haga-labs)
 [![Portfolio](https://img.shields.io/badge/Portfolio-mushoodhanif.com-0f172a?style=for-the-badge&logo=safari&logoColor=white)](https://mushoodhanif.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mushood-hanif)
