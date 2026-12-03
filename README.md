@@ -107,11 +107,7 @@ Full detail in my [résumé](https://mushoodhanif.com) and on [LinkedIn](https:/
 
 ---
 
-### Contribution Activity
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DivineDemon&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="100%"/>
-</div>
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=DivineDemon&theme=0)](https://git-wrapped.com/profiles/DivineDemon)
 
 ---
 
