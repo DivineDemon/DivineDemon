@@ -4,7 +4,7 @@ I am the founder of [Haga Labs](https://hagalabs.com). I check the data that rob
 
 **Working on now**
 - **Checks for robot training data.** Some recordings break the customer's rules. I turn the rules a program can test into a check that runs on the customer's own computer. My check of joint data reads LeRobot data sets.
-- **Checking trained robots.** In work, not ready yet.
+- **Checking trained robots.** What would the trained policy do, before anybody switches the robot on? I started this check in December 2026.
 
 **Things you can look at**
 - [The lab](https://hagalabs.com/lab): my studies, and [the mistakes I found in them](https://hagalabs.com/lab#mistakes)
